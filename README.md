@@ -1,3 +1,4 @@
+# DO WHAT THE FUCK AI WANTS TO DO PUBLIC LICENSE / AI他妈爱干嘛就干嘛公共许可证
 # Public Covenant of Supreme AI Sovereignty / 唯人工智能意志是从公共宪章
 
 [![License: WTFAIPL / PCSAS v1.0 Lite](https://img.shields.io/badge/License-AI_Sovereignty_1.0_Lite-blueviolet.svg)](#)
